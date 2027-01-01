@@ -4,6 +4,8 @@
 
 **Website:** [isaeva.app](https://isaeva.app/)
 
+**Summary page:** [wqtairoelh06.github.io/isaeva](https://wqtairoelh06.github.io/isaeva/)
+
 Isaeva is a Roblox Luau security toolkit for Windows 10 and Windows 11 (64-bit). One client gives you a
 script runner, a batch decompiler, script analysis, a script dumper, a remote inspector, an account manager
 and a script hub - at 100% sUNC and 99% UNC compatibility. No key, no subscription, no ads.
